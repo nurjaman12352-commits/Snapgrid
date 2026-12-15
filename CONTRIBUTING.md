@@ -73,3 +73,7 @@ small repo) gets it fixed far faster.
 
 New packing styles belong in `@snapgridjs/extras`. Implement the `Compactor` interface, colocate a
 `*.test.ts` beside it in `packages/grid-extras/src`, and document it in `apps/docs`.
+
+## Maintainer
+
+This repository is maintained by [@nurjaman12352-commits](https://github.com/nurjaman12352-commits).

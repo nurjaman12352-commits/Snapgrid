@@ -1,24 +1,31 @@
-# Security Policy
+# Security policy
 
 ## Supported versions
 
-snapgrid is pre-1.0; security fixes are applied to the latest published minor.
-
-| Version | Supported |
-| --- | --- |
-| latest | ✅ |
-| older | ❌ |
+The default branch and the latest release receive fixes. Older tags are
+supported as time allows.
 
 ## Reporting a vulnerability
 
-Please **do not** open a public issue for security problems.
+Use GitHub's private report form: **Security → Report a vulnerability** on this
+repository. Please do not open a public issue first.
 
-Instead, report it privately via [GitHub Security Advisories](https://github.com/eleung/snapgrid/security/advisories/new),
-or email the maintainers. Include:
+Include:
 
-- a description of the issue and its impact,
-- steps to reproduce (a minimal repro is ideal),
-- affected versions.
+- the affected version, tag or commit
+- steps to reproduce, ideally a minimal case
+- the impact you expect
+- a suggested fix if you have one
 
-You'll get an acknowledgement within a few days. Once the issue is confirmed and fixed, we'll
-publish a release and credit you (unless you prefer to remain anonymous).
+## What to expect
+
+- acknowledgement within three working days
+- an assessment and a rough timeline within ten working days
+- credit in the advisory, unless you ask to stay anonymous
+
+## Scope
+
+This policy covers the code in this repository. Vulnerabilities in dependencies
+belong in the projects that ship them.
+
+Maintained by [@nurjaman12352-commits](https://github.com/nurjaman12352-commits). Last reviewed 2026.

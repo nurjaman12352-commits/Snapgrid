@@ -1,3 +1,22 @@
+# React
+
+snapgrid is a react-grid-layout v2 alternative built on dnd-kit. Drag, resize, repack, and drag between grids
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-c2410c.svg)](./LICENSE) [![npm](https://img.shields.io/npm/v/@snapgridjs/react.svg)](https://www.npmjs.com/package/@snapgridjs/react) [![bundle size](https://img.shields.io/bundlephobia/minzip/@snapgridjs/react.svg)](https://bundlephobia.com/package/@snapgridjs/react) [![CI](https://github.com/eleung/snapgrid/actions/workflows/ci.yml/badge.svg)](https://github.com/eleung/snapgrid/actions/workflows/ci.yml) [![types](https://img.shields.io/badge/types-included-blue.svg)](#)
+
+## Table of contents
+
+- [Why snapgrid](#why-snapgrid)
+- [snapgrid vs react-grid-layout](#snapgrid-vs-react-grid-layout)
+- [Bundle size, honestly](#bundle-size-honestly)
+- [Install](#install)
+- [Quick start](#quick-start)
+- [Packages](#packages)
+- [Development](#development)
+- [Acknowledgements](#acknowledgements)
+
+---
+
 <div align="center">
 
 <picture>
@@ -8,12 +27,6 @@
 **A [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) v2 alternative, built on [dnd-kit](https://github.com/clauderic/dnd-kit).**
 
 Draggable, resizable, responsive grid layouts for **React, Svelte, Vue, and Solid**, with pluggable packing and dragging tiles _between_ grids.
-
-[![License: MIT](https://img.shields.io/badge/license-MIT-c2410c.svg)](./LICENSE)
-[![npm](https://img.shields.io/npm/v/@snapgridjs/react.svg)](https://www.npmjs.com/package/@snapgridjs/react)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/@snapgridjs/react.svg)](https://bundlephobia.com/package/@snapgridjs/react)
-[![CI](https://github.com/eleung/snapgrid/actions/workflows/ci.yml/badge.svg)](https://github.com/eleung/snapgrid/actions/workflows/ci.yml)
-[![types](https://img.shields.io/badge/types-included-blue.svg)](#)
 
 [**Documentation**](https://snapgrid.dev) ·
 [Getting Started](https://snapgrid.dev/react/docs/getting-started) ·
@@ -78,7 +91,6 @@ snapgrid itself is ~8 kB brotli, but it's built on [dnd-kit](https://dndkit.com/
 ## Install
 
 ```sh
-# React
 pnpm add @snapgridjs/react @dnd-kit/react @dnd-kit/dom
 
 # Svelte 5
@@ -194,6 +206,10 @@ snapgrid stands on the shoulders of [dnd-kit](https://github.com/clauderic/dnd-k
 layer) and [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) (whose `core`
 packing engine it adapts).
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-[MIT](./LICENSE) © Edmond Leung
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
